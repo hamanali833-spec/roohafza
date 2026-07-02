@@ -1,0 +1,7 @@
+roohhafza_env/
+__pycache__/
+*.db
+.ipynb_checkpoints/
+
+
+
